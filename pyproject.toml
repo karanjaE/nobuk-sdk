@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "nobuk-sdk"
+version = "0.1.0"
+description = "Developer toolkit for Nobuk"
+authors = ["Your Name <you@example.com>"]
+license = "MIT"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+dotenv = "^0.9.9"
+requests = "^2.32.5"
+
+
+[tool.poetry.group.dev.dependencies]
+bpython = "^0.25"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
