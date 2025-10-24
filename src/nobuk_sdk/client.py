@@ -13,7 +13,6 @@ class NobukClient:
         api_key: Your Nobuk API key
         org_id: Your organization ID
         base_url: Base URL for the API (defaults to production)
-        paylink_id: Your paylink ID (optional, can be set per request)
         sale_trx_code: Your sale transaction code (optional)
         collection_id: Your collection ID (optional)
 
@@ -33,7 +32,6 @@ class NobukClient:
         api_key: str,
         org_id: str,
         base_url: Optional[str] = None,
-        paylink_id: Optional[str] = None,
         sale_trx_code: Optional[str] = None,
         collection_id: Optional[str] = None,
     ):
@@ -43,7 +41,7 @@ class NobukClient:
         self.api_key = api_key
         self.org_id = org_id
         self.base_url = base_url or self.DEFAULT_BASE_URL
-        self.paylink_id = paylink_id
+        self.paylink_id = os.getenv("NOBUK_PAYLINK_ID")
         self.sale_trx_code = sale_trx_code
         self.collection_id = collection_id
 
@@ -80,7 +78,6 @@ class NobukClient:
             api_key=api_key,
             org_id=org_id,
             base_url=os.getenv("NOBUK_BASE_URL"),
-            paylink_id=os.getenv("NOBUK_PAYLINK_ID"),
             sale_trx_code=os.getenv("NOBUK_SALE_TRX_CODE"),
             collection_id=os.getenv("NOBUK_COLLECTION_ID"),
         )

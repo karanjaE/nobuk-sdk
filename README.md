@@ -52,7 +52,7 @@ stk = StkPush(client)
 
 try:
     response = stk.send(
-        phone_number="0722636494",
+        phone_number="0722XXXXXX",
         amount="100",
         payer_name="John Doe",
         payment_details="Payment for order #123"

@@ -1,5 +1,6 @@
 """STK Push functionality for Nobuk Payments API"""
 
+import os
 import requests
 from typing import Optional, Dict, Any
 from .client import NobukClient
@@ -43,7 +44,7 @@ class StkPush:
         Send an STK push request to the customer's phone.
 
         Args:
-            phone_number: Customer's phone number (format: 0722636494)
+            phone_number: Customer's phone number (format: 0722XXXXXX)
             amount: Amount to charge (as string)
             payer_name: Name of the payer
             payment_details: Description of the payment
